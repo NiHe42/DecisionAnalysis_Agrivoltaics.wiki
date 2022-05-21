@@ -4,6 +4,12 @@ https://cory-whitney.shinyapps.io/Decision_Analysis_Course/#section-introduction
 
 
 
-**Literature:**
+**Scientific literature:**
 
 https://www.zotero.org/groups/4684521/da_agrivoltaics?token=0n6cgdusyuypfism1dhee6k9kyn2yk1cfb2srh0s
+
+
+**Agrivoltaics**
+
+Guideline. Mainly for Germany but also with some general info:
+https://www.ise.fraunhofer.de/content/dam/ise/en/documents/publications/studies/APV-Guideline.pdf
