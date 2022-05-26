@@ -11,7 +11,7 @@ https://www.zotero.org/groups/4684521/da_agrivoltaics?token=0n6cgdusyuypfism1dhe
 
 **Agrivoltaics**
 
-Fraunhover Gambia/Mali:<b>
+Fraunhover Gambia/Mali:  
 https://www.ise.fraunhofer.de/en/research-projects/apv-maga.html
 
 Guideline. Mainly for Germany but also with some general info:
