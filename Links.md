@@ -14,7 +14,7 @@ https://www.zotero.org/groups/4684521/da_agrivoltaics?token=0n6cgdusyuypfism1dhe
 **Fraunhover Gambia/Mali:**  
 https://www.ise.fraunhofer.de/en/research-projects/apv-maga.html
 
-**PV panels and crop interactions:**  
+**PV panels and crop interactions in dry environments:**  
 https://www.youtube.com/watch?v=y0V0LYCrE8c&t=1629s (14:20-27:00)  
 _(link to related paper: https://www.researchgate.net/publication/335583033_Agrivoltaics_provide_mutual_benefits_across_the_food-energy-water_nexus_in_drylands)_
 
