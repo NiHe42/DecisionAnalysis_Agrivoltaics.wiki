@@ -18,5 +18,8 @@ https://www.ise.fraunhofer.de/en/research-projects/apv-maga.html
 https://www.youtube.com/watch?v=y0V0LYCrE8c&t=1629s [minute 14:20-27:00]  
 _(link to related paper: https://www.researchgate.net/publication/335583033_Agrivoltaics_provide_mutual_benefits_across_the_food-energy-water_nexus_in_drylands)_
 
+**General benefits of APV in Mali and social/governmental risks:**
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4088544
+
 **Guideline. Mainly for Germany but also with some general info:**  
 https://www.ise.fraunhofer.de/content/dam/ise/en/documents/publications/studies/APV-Guideline.pdf
