@@ -21,5 +21,8 @@ _(link to related paper: https://www.researchgate.net/publication/335583033_Agri
 **General benefits of APV in Mali and social/governmental risks:**  
 https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4088544
 
+**Effect of shading on different crops - meta analysis:**  
+https://www.researchgate.net/publication/356583767_Contrasting_yield_responses_at_varying_levels_of_shade_suggest_different_suitability_of_crops_for_dual_land-use_systems_A_meta-analysis
+
 **Guideline. Mainly for Germany but also with some general info:**  
 https://www.ise.fraunhofer.de/content/dam/ise/en/documents/publications/studies/APV-Guideline.pdf
